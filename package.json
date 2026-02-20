@@ -17,6 +17,6 @@
 	},
 	"homepage": "https://github.com/elielaurentraphael/SAYNA-JAVASCRIPT-BATMAN2#readme",
 	"dependencies": {
-		"swiper": "^10.2.0"
+		"swiper": "^12.1.2"
 	}
 }
